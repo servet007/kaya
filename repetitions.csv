@@ -1,0 +1,18 @@
+type,text,other,score,line_no
+long,"Et si vos réactions les plus vives, vos décisions prises au quart de tour, vos peurs sans cause apparente, n'étaient que l'écho de messages anciens, ces **conditionnements** profonds et logiciels émotionnels qui, dès l'enfance, orientent votre vie d'adulte par des r**éponses automatiques** nées de scènes en apparence banales — porte qui claque, gravier dans la paume — ou de blessures floues, composant ainsi un **programme-code interne** discret dont comprendre la logique devient une clé pour redevenir acteur de votre propre histoire ?","Phrase introductive de 90+ mots avec multiples subordonnées",95,5
+duplicate,porte qui claque,"Répété : ligne 11, 31",75,11
+duplicate,gravier/gravillons dans la paume/main,"Variations répétées : lignes 13, 15, 31",70,13
+duplicate,Cette/Ce/Ces + [nom] (structure),"Pattern narratif répété 8+ fois (exposé, dessin, table, pile de courrier, etc.)",80,23
+duplicate,pourrait/peut/peut-être (modaux),"Surutilisation avec termes obligatoires : lignes 13, 17, 27, 29, 69, 75, 105",85,27
+duplicate,"de/du X à/comme/au Y (structure spatiale)","Répété 6+ fois : 'du réfrigérateur au dernier bus', 'de la cour comme de la cantine', 'dans la voix comme dans la main'",75,43
+duplicate,L'enfant... Devenu adulte (pattern),"Structure parallèle répétée lignes 71-73, 75-77",65,71
+pleonasm,se déclinent aussi entre... et...,"'Se décliner' implique déjà la diversité",50,41
+pleonasm,s'entremêlent fréquemment,"'S'entreməler' contient déjà l'idée de complexité/fréquence",55,47
+pleonasm,Ces scènes sculptent... se sédimentent,"Métaphores redondantes (sculpter + sédimenter = même idée d'inscription durable)",60,37
+long,"L'interphone retentit en pleine nuit, puis le silence retombe. Personne. Le cœur cogne. L'explication adulte — « une erreur » — ne change rien. Le malaise s'installe...","Accumulation de phrases courtes créant une lourdeur (5 phrases en 3 lignes)",70,49
+long,Votre premier exposé devant la classe. Les fiches... Un rire... Le professeur... Ce jour-là...,"Séquence narrative fragmentée sur 5 phrases courtes successives",65,23
+duplicate,la cour/les couloirs,"Répété 5+ fois comme ancrage spatial redondant",60,22
+duplicate,cantine/table de cantine,"Répété 4 fois",55,43
+pleonasm,micro-événements dérisoires pour les grands,"'Micro' et 'dérisoire' sont redondants",45,31
+duplicate,Reconnaître (début de phrase),"Répété lignes 97, 99",50,97
+long,"Et si la clé n'était pas de désactiver ce programme-code interne, mais d'apprendre à en devenir le programmeur ?","Double négation + structure conditionnelle complexe",60,109

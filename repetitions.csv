@@ -1,0 +1,16 @@
+type,text,other,score,line_no
+duplicate,"l'enfant","l'enfant intérieur / la part jeune / l'enfant que vous étiez / la part qui",85,multiple
+duplicate,"option","option nouvelle / option supplémentaire / une autre option / une issue",75,multiple
+duplicate,"offrir","offrir ce qui manquait / offrir une présence / offrir à la part jeune",70,multiple
+pleonasm,"minuscule : une reconnaissance","'minuscule' puis énumération détaillée qui n'est pas minuscule",60,27
+duplicate,"présence","présence simple / une présence / présence, permission, lien",65,multiple
+duplicate,"ce qui manquait","ce qui lui a manqué / ce qui manquait / l'option manquante",80,multiple
+long,"Quand on se représente vivement un aliment très acidulé, le palais réagit parfois. De manière comparable, revisiter un souvenir","Métaphore longue pour introduire un concept simple",55,52
+duplicate,"protéger","protéger / protection / stratégie qui a aidé",70,multiple
+duplicate,"À l'intérieur / à l'extérieur","À l'extérieur, rien d'exceptionnel ; à l'intérieur, tout s'étire",50,19
+pleonasm,"modeste. Quelques secondes suffisent","Si quelques secondes suffisent, pas besoin de 'modeste'",45,60
+duplicate,"pas à pas / minuscule / infime","Insistance répétée sur la petitesse du geste",68,multiple
+long,"Reconnaître ce bon motif — protéger — apaise la lutte intérieure. On cesse de se traiter d'« auto-saboteur » ; on remercie","Structure explicative redondante avec la suite",58,49
+duplicate,"déclencheur","un déclencheur / Lorsque le déclencheur réapparaît",55,14
+pleonasm,"simple : s'asseoir deux minutes","'simple' suivi d'actions déjà simples par nature",52,33
+duplicate,"élargit / ouvre","élargit le registre / s'ouvre alors / élargissez la carte",62,multiple

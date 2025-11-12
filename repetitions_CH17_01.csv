@@ -1,0 +1,23 @@
+type,text,other,score,line_no
+repetition,souvent,"Adverbe d'atténuation répété, affaiblit les affirmations",72,13-84
+repetition,parfois,"Adverbe d'atténuation répété, affaiblit les affirmations",68,13-53
+repetition,parenthèse,"Terme-clé surexploité (8 occurrences), chercher variantes",75,1-104
+repetition,observer/observation,"Famille lexicale répétée (7+ occurrences), varier le vocabulaire",78,5-27
+repetition,programme-code interne,"Métaphore technique répétée 3 fois, dilue l'impact",65,9-99
+repetition,tisane,"Objet emblématique répété 5 fois, varier les exemples",55,8-106
+repetition,trois jours,"Expression répétée 4 fois, chercher pronoms ou ellipses",60,15-44
+repetition,liberté de choisir,"Formule répétée à l'identique, reformuler l'une des deux",70,79-99
+repetition,présence,"Concept répété 5+ fois dans derniers paragraphes, synonymes nécessaires",73,82-106
+repetition,choix/choisir,"Famille lexicale omniprésente (10+ occurrences), diversifier",80,3-99
+repetition,simple/simplement/simplicité,"Champ sémantique répété 6 fois, chercher alternatives",68,15-97
+repetition,clarté/au clair,"Terme et dérivés répétés en fin de chapitre (4 fois)",66,72-97
+duplicate,automatique/machinal/réflexe,"Trois synonymes pour même idée, unifier la terminologie",62,3-77
+duplicate,"conditionnements installés / conditionnements face à","Redondance conceptuelle, fusionner les occurrences",58,5-22
+duplicate,"ni la perte de poids ni la performance / ni compter des calories","Double négation du régime, une seule formulation suffit",64,5-15
+duplicate,écoute/attention/discernement,"Trois termes proches désignant même posture, en garder deux",70,13-99
+pleonasm,pause hors du temps,"Pause implique déjà suspension temporelle, redondance",48,5-5
+pleonasm,vieilles peurs,"Peur implique déjà l'ancienneté, supprimer vieilles",52,30-30
+long,"Cette expérience se présente comme un temps d'arrêt...","Phrase complexe de 3 propositions, scinder après internes",82,5-7
+long,"Sur trois jours — durée brève, mais suffisante...","Construction à tiroirs, scinder après observer",77,15-16
+long,"Cette présence peut infuser d'autres domaines...","Phrase à 3 segments avec deux-points et points-virgules, scinder",80,73-75
+long,"Un changement mené loin du monde a peu de chances de durer.","Phrase dense, développer en deux pour clarifier lien cause-effet",55,33-33

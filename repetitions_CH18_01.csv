@@ -1,0 +1,26 @@
+type,text,other,score,line_no
+repetition,parenthèse,Répété 6× (titre + corps). Varier : intermède / suspension / temps d'arrêt.,75,1-91
+repetition,quotidien,Répété 8×. Alterner : journée / vie courante / ordinaire.,70,3-89
+repetition,observer/observation,Famille lexicale 9×. Varier : constater / remarquer / percevoir.,72,3-67
+repetition,programme-code interne,Expression technique répétée 3×. Suffit 1× + pronoms.,65,5-85
+repetition,tisane,Répété 7×. Contextualiser ou varier : infusion / boisson chaude.,68,7-91
+repetition,eau pétillante,Répété 4×. Réduire à 2 mentions.,55,7-53
+repetition,trois jours,Répété 6×. Après 1ère mention utiliser : cette durée / la période.,60,11-57
+repetition,présence,Répété 5× (surtout fin). Varier : attention / conscience / vigilance.,64,15-91
+repetition,écoute/écouter,Famille 6×. Alterner : être attentif / se relier / accueillir.,62,11-83
+repetition,choix/choisir,Famille 8×. Équilibrer avec : décider / opter / préférer.,66,1-91
+repetition,automatisme/automatique,Famille 7×. Varier : réflexe / machinal / spontané.,69,3-31
+repetition,habitude,Répété 5×. Alterner : routine / pli / usage.,58,31-85
+repetition,conditionner/conditionnement,Famille 4× en section 3. Suffit 2×.,61,25-31
+repetition,souvent,Adverbe d'atténuation 5×. Réduire à 2.,52,11-73
+repetition,parfois,Adverbe d'atténuation 6×. Limiter à 2-3.,54,13-77
+pleonasm,"pause hors du temps",Redondance : pause implique déjà suspension temporelle.,48,3
+pleonasm,"temps d'arrêt pour observer",Arrêt = déjà temps de pause. Simplifier.,45,5
+pleonasm,"simple : présence et discernement",Discernement découle de présence attentive. Choisir un terme.,42,15
+pleonasm,"liberté de choisir",Liberté inclut le choix. Dire : liberté / capacité de choisir.,50,81-91
+duplicate,Avertissement médical,Répété lignes 7 et 83-85. Unifier en une mention forte.,70,7-85
+duplicate,Non un régime/performance,Concept répété lignes 5 et 9-11. Fusionner.,65,5-11
+long,Imaginez une pause...,63 mots avec 3 subordonnées. Scinder après "— non un protocole".,78,3-7
+long,Sur trois jours...,52 mots. Point après "quotidien" puis nouvelle phrase.,72,13-15
+long,Face au présentoir...,48 mots. Scinder après "elle-même" (nouveau § corps/programme).,68,29-31
+long,Cette présence peut...,44 mots multiples : Point après "habitude".,66,73-77

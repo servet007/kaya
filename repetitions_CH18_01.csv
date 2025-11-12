@@ -1,0 +1,23 @@
+type,text,other,score,line_no
+repetition,pause/parenthèse,Métaphore répétée 9+ fois dans tout le chapitre; varier avec « suspension » « trêve » « temps mort »,78,1-30
+repetition,trois jours,Répété 5 fois; après mention initiale utiliser « cette période » « la durée » « ce laps »,72,5-28
+repetition,observer/observation,Famille lexicale 8+ occurrences; alterner « examiner » « constater » « remarquer » « noter »,70,2-25
+repetition,tisane(s),Détail concret répété 6 fois; réduire à 2-3 mentions ou généraliser « boissons simples »,68,2-30
+repetition,quotidien,5 occurrences rapprochées; varier « ordinaire » « jour à jour » « vie courante » « habituel »,65,2-30
+repetition,programme-code interne,Expression technique 3 fois identique; garder 1-2 max ou raccourcir « ce code » après intro,75,2-30
+repetition,conditionnements,3 fois en début (§2-4); après §4 préférer « ces mécanismes » « ces réflexes » « ces schémas »,64,2-7
+repetition,souvent,Hedging 6 occurrences; affaiblit le propos; réduire à 2 usages stratégiques maximum,62,3-27
+repetition,parfois,Hedging 5 fois; limiter à 1-2 occurrences pour renforcer clarté et conviction du texte,58,8-25
+repetition,plutôt que,Construction comparative répétée 3 fois; varier « au lieu de » « et non » « sans »,55,2-22
+repetition,liberté de choisir,Formule identique 3 fois; deuxième mention peut devenir « cette autonomie » « ce pouvoir »,72,25-30
+repetition,présence,4 occurrences dont 2 en conclusion; varier « attention » « conscience » « vigilance »,60,5-30
+repetition,écoute/écouter,Terme-clé légitime mais 4 fois; après §10 alterner « être attentif à » « prêter attention »,52,3-28
+repetition,automatique(s),3 fois en §1-3; dès §4 préférer synonymes « machinal » « réflexe » « spontané » « instinctif »,58,1-4
+duplicate,optionnel + avis médical,Répété §2 et §26-27 (nature volontaire + précaution); unifier ou faire renvoi court « cf. §2 »,70,2-27
+duplicate,observation automatismes quotidiens,§7-8 et §11-13 décrivent processus similaire; fusionner ou clarifier différence contextuelle,66,7-13
+duplicate,ne vise ni performance ni perte poids,Affirmé §2 et §3; une seule déclaration nette suffit pour établir le positionnement,62,2-3
+pleonasm,"pause hors du temps",« Hors du temps » implicite dans « pause »; garder un seul qualificatif ou reformuler,48,2
+pleonasm,"temps d'arrêt",Sur même ligne que « pause »; redondant - choisir un seul ou qualifier différemment,46,2
+pleonasm,"voir à l'œuvre",Expression figée acceptable mais « observer directement » serait plus précis et moins convenu,42,7
+long,"Cette expérience se présente... le contraindre",63 mots 4 subordonnées §2; scinder après « quotidien » puis « Dans ce calme créé... »,80,2
+long,"La parenthèse détox invite... leur intensité",55 mots 3 subordonnées §8; couper après « jugement ». « On remarque ensuite que... »,76,8

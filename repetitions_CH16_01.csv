@@ -1,0 +1,21 @@
+type,text,other,score,line_no
+repetition,programme-code interne,Métaphore répétée 2 fois (paragraphes 1 et 3),75,4-15
+repetition,étiquettes de supermarché,Métaphore identique utilisée 2 fois dans des contextes proches,70,4-10
+repetition,réponses automatiques,Expression répétée 3 fois sans variation,80,5-17
+repetition,conditionnements,Terme récurrent 4 fois; chercher synonymes,65,3-27
+repetition,sollicitation,Répété 2 fois dans le même paragraphe (attentes extérieures),60,21-21
+repetition,micro-réglages,Répétition immédiate dans la même phrase finale,55,32-32
+repetition,choix,Terme central mais suremployé (7+ occurrences),85,4-38
+duplicate,pilote automatique + programme-code,Deux métaphores pour le même concept (automatisme mental),78,4-13
+pleonasm,apaisement progressif + retour au calme,Redondance conceptuelle dans la même phrase,65,26-27
+pleonasm,davantage d'aisance + bien-être plus profond,Cumul de formulations positives similaires,60,23-23
+long,Nous avançons souvent guidés par...,Phrase de 38 mots avec incises multiples; scinder en 2,82,3-4
+long,S'agissant d'habitudes de vie...,Phrase de 32 mots avec structure alourdie; simplifier,75,21-22
+repetition,souvent,Adverbe de hedging répété 3 fois,50,3-32
+repetition,parfois,Adverbe de hedging répété 3 fois,52,4-33
+repetition,peine à,Expression d'hésitation répétée 2 fois,48,4-10
+long,Les exigences d'autrui imposent...,Enchaînement de 3 phrases courtes pouvant former 1 seule,68,22-23
+duplicate,voix héritées + conditionnements + habitudes anciennes,Trois termes pour désigner les mêmes influences passées,72,3-11
+pleonasm,dialogue plus vrai avec soi-même,Pléonasme: un dialogue avec soi est par nature avec soi-même,58,38-39
+repetition,émerge/émergent,Verbe répété 2 fois dans des contextes proches,45,4-28
+duplicate,ralentir + nommer posément,Deux actions qui expriment la même idée de lenteur intentionnelle,62,31-32

@@ -1,0 +1,17 @@
+type,text,other,score,line_no
+repetition,"sans (examen, intention négative, s'en rendre compte, voir, y penser, ce contrepoint, être pré-orientée)","Préposition répétée 7+ fois dans des contextes différents, alourdissant la lecture",75,5-85
+repetition,"on / l'on (pense, cherche, surveille, invoque, croit, se sent, tempère, emprunte)","Pronom indéfini utilisé excessivement (12+ occurrences), impersonnalise le propos",80,10-70
+repetition,"regard (regard, observer, regarder, contempler, fixer, surveiller)","Champ lexical du regard très dense (8+ occurrences), peut lasser malgré la cohérence thématique",65,1-82
+repetition,"répéter / répétition / reprises","Terme répété 5 fois, crée une mise en abyme involontaire",60,5-50
+repetition,"parfois / souvent","Adverbes de fréquence alternés mécaniquement (5 occurrences)",55,7-80
+repetition,"Quand / Lorsque / Quand vous","Conjonctions temporelles en tête de phrase/paragraphe (4 occurrences rapprochées)",50,5-60
+long,"Nous prononçons souvent, de bonne foi, des phrases qui — reprises sans examen — se muent en conditionnements ; elles enclenchent des réponses automatiques et installent un programme-code interne qui oriente nos choix à notre insu.","Phrase-fleuve de 35 mots avec incises multiples, difficile à suivre",70,5-6
+long,"Celui ou celle qui a besoin de contempler le malheur d'autrui pour valoriser sa propre situation reste mentalement rivé·e au négatif.","27 mots, structure alourdie par la périphrase inclusive",60,29-30
+long,"Imaginez la situation inverse : vous seriez le seul de vos proches à rencontrer des obstacles persistants tandis que les autres avancent sereinement.","25 mots, hypothèse complexe qui pourrait être scindée",55,45-46
+long,"Alors, sans s'en rendre compte, lorsqu'une personne expose des projets avec enthousiasme, il arrive que l'on tempère son ardeur par des « conseils de prudence » qui ne sont que le reflet de freins intériorisés — déjà codés dans un programme-code interne façonné par le passé.","48 mots, accumulation de subordonnées et incises nuit à la clarté",85,47-49
+duplicate,"conditionnements → réponses automatiques → programme-code interne","Triptyque terminologique répété 3 fois quasi identiquement (intro, §2, §4), lourdeur pédagogique",70,5-50
+duplicate,"Idée de transmission inconsciente de limites","Concept développé au §2 (transmission prédiction), §4 (normaliser parcours), §5 (fermer portes), redondance structurelle",75,13-54
+duplicate,"Métaphore spatiale du regard détourné","Ombre/lumière (§3), fenêtre/mur (§6), même image recyclée",65,28-75
+pleonasm,"vivre son expérience singulière","Expérience est déjà intrinsèquement personnelle",40,7-8
+pleonasm,"empreinte discrète (titre) + agit à bas bruit + en sourdine","Triple redondance de l'idée de subtilité en 20 lignes",68,19-43
+pleonasm,"se rassurer en se comparant / gratitude par comparaison / comparaison avec situation défavorable","Concept de comparaison répété 3 fois dans le même développement",72,23-33

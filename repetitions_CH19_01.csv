@@ -1,0 +1,23 @@
+type,text,other,score,line_no
+repetition,trois jours,"Répété 8× : titre, §3, §5, §8, §14, §15, §24, §26 — généraliser après 1ère mention",85,1-26
+repetition,observation/observer,"Famille lexicale sur-employée (>15×) — varier : constater, examiner, regarder, relever",82,3-26
+repetition,attention/attentif,"Répété >12× — alterner : vigilance, présence, conscience, éveil",78,3-26
+repetition,automatisme/automatique,"Utilisé 7× — varier : réflexe, mécanique, pilote automatique",75,3-26
+long,Première phrase (73 mots),"Scinder après 'potentiel ;' puis simplifier la 2e partie sur programme-code",90,3
+repetition,programme-code interne,"Répété 2× (§3, §5) — conserver §3, remplacer §5 par 'nos scripts'",70,3-5
+repetition,"souvent, parfois, peut-être","Adverbes de modalisation (>10 occurrences) — réduire de 50% pour affirmer le propos",72,3-26
+repetition,pensée(s),"Répété 9× — varier : idée, mental, réflexion, cogitation",68,11-22
+repetition,carnet,"Répété 5× — après 1ère intro, remplacer par 'le noter' ou omettre",65,9-26
+repetition,nommer/noter pattern,"Duo répété 8× — alterner : étiqueter, consigner, désigner, repérer",70,6-22
+duplicate,trames vs programme-code,"Deux métaphores pour même concept — unifier sur 'trames' ou 'scripts'",74,5-14
+repetition,déclencheur(s),"Répété 4× dans §21-22 seul — 1ère fois développer, puis 'stimulus' ou pronom",66,21-22
+repetition,verre d'eau,"Objet concret répété 4× — généraliser après §17 : 'boire', 'un geste simple'",64,17-24
+repetition,conditionnement/conditionné,"Famille lexicale 5× — varier : habitude imposée, réponse acquise",67,3-17
+repetition,présence/présent,"Répété 7× — alterner : instant, ici-maintenant, immédiateté",69,6-26
+duplicate,réponses vs réactions automatiques,"Doublons conceptuels (§3, §5, §21) — harmoniser sur 'réactions automatiques'",71,3-21
+repetition,flux,"Répété 4× (flux des réponses, suspendre le flux) — varier : courant, flot",62,3-6
+repetition,interstice,"Répété 2× (interstice de choix §15, §22) — 2e occurrence : 'espace', 'écart'",63,15-22
+pleonasm,l'on (7 occurrences),"Archaïsme formel 'l'on' — simplifier en 'on' sauf euphonie stricte",58,9-26
+long,§14 dernière phrase (24 mots),"Découper après 'pratiques' : nouvelle phrase sur les exemples concrets",55,24
+repetition,"ces trois jours (anaphore)","Anaphore lourde en début de §14, §24 — remplacer §24 par 'cette parenthèse'",60,14-24
+repetition,réside/tient (l'essentiel),"Pattern 'l'essentiel réside/tient' répété 3× — varier la construction",57,8-26

@@ -1,0 +1,25 @@
+type,text,other,score,line_no
+repetition,observer/observation,"Famille lexicale sur-employée; varier: constater, examiner, noter, relever, apercevoir",82,3-13
+repetition,réponse/réaction,Doublet récurrent; harmoniser sur réaction automatique ou varier avec comportement,78,2-21
+repetition,programme-code interne,"Métaphore technique répétée 5 fois; garder 1-2 occurrences, sinon schéma appris / scripts internes",85,3-21
+repetition,automatique/automatisme,"Champ sémantique central mais sur-représenté; varier: machinal, réflexe, mécanique",76,3-21
+repetition,attention/attentif,"Terme modal récurrent; alterner: vigilance, présence, conscience, regard",70,3-17
+repetition,espace/place,"Doublet spatial répété; unifier ou préciser: marge, intervalle, latitude",68,2-21
+repetition,conditionnement/conditionné,"Lexème titre omniprésent; varier: habitude forgée, réflexe acquis, schéma appris",74,1-19
+repetition,ici et maintenant,Expression figée; limiter à 1 occurrence ou reformuler: dans l'instant présent,65,3
+repetition,souvent/parfois/peut-être,Adverbes d'atténuation sur-employés; réduire de moitié en affirmant directement,72,3-19
+repetition,simplement/seulement,Modalisateurs faibles répétés; supprimer ou remplacer par structures affirmatives,66,9-10
+repetition,imaginez/imaginons,"Cadre d'invitation répété; varier: supposez, prenez l'exemple, considérez",64,9-12
+duplicate,schéma vs programme-code,Deux termes pour même concept; unifier sur schéma interne ou programme appris,70,3-21
+duplicate,étiquette vs croyance,Concepts proches; préciser distinction ou unifier terminologie,62,4-7
+pleonasm,simple conscience,Redondance légère; conscience suffit,58,10
+pleonasm,liberté intérieure tangible,Adjectifs redondants; choisir un seul qualificatif fort,60,21
+long,"Vos réponses automatiques dessinent parfois des trajets pré-tracés, à ...",Phrase de 69 mots; scinder en 2 propositions,80,3
+long,"Vous connaissez ces refrains : « Je ne supporte pas l'attente », « Je ...",Phrase de 76 mots; scinder en 2 propositions,80,5
+long,Ces habitudes fonctionnent comme des filtres permanents. La personne c...,Phrase de 83 mots; scinder en 2 propositions,80,6
+long,"Pour desserrer ces étiquettes, il est utile d'en écouter la tonalité :...",Phrase de 58 mots; scinder en 2 propositions,80,7
+long,"Dans cette phase, il s'agit seulement d'apercevoir vos réactions, sans...",Phrase de 67 mots; scinder en 2 propositions,80,9
+long,"Si l'irritation monte parce que le bus a deux minutes de retard, const...",Phrase de 89 mots; scinder en 2 propositions,80,10
+long,"Imaginez un verre qu'on remplit lentement, goutte après goutte, sous u...",Phrase de 61 mots; scinder en 2 propositions,80,12
+long,Ce phénomène illustre la façon dont nos automatismes s'accumulent en a...,Phrase de 84 mots; scinder en 2 propositions,80,13
+long,"Pour assouplir vos schémas, commencez par des situations à faible enje...",Phrase de 68 mots; scinder en 2 propositions,80,15
